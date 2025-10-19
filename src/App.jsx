@@ -34,10 +34,16 @@ function App() {
 
 function Profile() {
   return (
-    <img
-      src="https://i.imgur.com/MK3eW3Am.jpg"
-      alt="Katherine Johnson"
-    />
+    <div class="background">
+      <div id="container">
+        <h3>***React Tutorial Output Only***</h3>
+        <img
+          src="https://i.imgur.com/MK3eW3Am.jpg"
+          alt="Katherine Johnson"
+        />
+        <h1>Katherine Johnson</h1>
+      </div>
+    </div>
   );
 }
 

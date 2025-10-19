@@ -33,6 +33,16 @@ body {
 h1 {
   font-size: 3.2em;
   line-height: 1.1;
+  color: #213547;
+  margin-bottom: 100px;
+  margin-top: 0;
+  padding-top: 0;
+}
+
+h3{
+  font-size: 1em;
+  font-style: italic;
+  color: #213547;
 }
 
 button {
@@ -65,4 +75,41 @@ button:focus-visible {
   button {
     background-color: #f9f9f9;
   }
+}
+
+div{
+  align-items: center;
+  display: flex;
+}
+
+#container{
+  flex-wrap: wrap;
+  justify-content: center;
+  background-color: whitesmoke;
+  padding: 30px;
+  height: 80%;
+  width: 400px;
+  border-radius: 50px;
+  box-shadow: 10px 10px 10px rgba(0,0,0,0.5);
+  border: 5px solid burlywood;
+}
+
+.background{
+  width: 100vw;
+  background-color: antiquewhite;
+  justify-content: center;
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+}
+
+img{
+  width: 70%;
+  border-radius: 30px;
+  box-shadow: 5px 5px 5px rgba(0,0,0,0.5);
+  border: 3px solid rgb(121, 79, 10);
+  margin-bottom: 0;
+  padding-bottom: 0;
 }
